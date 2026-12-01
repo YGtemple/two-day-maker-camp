@@ -1,0 +1,159 @@
+[
+  {
+    "file": "earth.jpg",
+    "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001386/GSFC_20171208_Archive_e001386~small.jpg",
+    "title": "Blue Marble 2012",
+    "credit": "NASA/NOAA/GSFC/Suomi NPP",
+    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+    "license": "NASA Media Usage Guidelines；教育用途；不暗示 NASA 背书",
+    "bytes": 68461,
+    "sha256": "6791d200aced713850c047a980e0d3b7d3984a7cbbd19ceb821b42a9dcd1b430"
+  },
+  {
+    "file": "moon.jpg",
+    "url": "https://images-assets.nasa.gov/image/KSC-20240819-PH-JBS01_0022/KSC-20240819-PH-JBS01_0022~small.jpg",
+    "title": "Creative Photography - Full Blue Moon",
+    "credit": "NASA/Ben Smegelsky",
+    "source": "https://images.nasa.gov/details/KSC-20240819-PH-JBS01_0022",
+    "license": "NASA Media Usage Guidelines；教育用途；不暗示 NASA 背书",
+    "bytes": 6055,
+    "sha256": "7a8f4b4c4a5549e89ae7ab2d2ff8757dbcb3d2ff14e64be1a589ccad1c0ffdc7"
+  },
+  {
+    "file": "rocket.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F680.png",
+    "title": "Rocket",
+    "author": "Kris Kowal",
+    "source": "https://openmoji.org/library/emoji-1F680/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Kris Kowal",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 13012,
+    "sha256": "35c13f8c667410e9f6e7dde6eb96e84ee00bbe3e95287bab83e4fbea52807140"
+  },
+  {
+    "file": "cat.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F408.png",
+    "title": "Cat",
+    "author": "Sofie Ascherl",
+    "source": "https://openmoji.org/library/emoji-1F408/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Sofie Ascherl",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 12886,
+    "sha256": "07bda0a7581705970eb8939ba77dd1d3cbf7c10a2aeda61048226d5299512844"
+  },
+  {
+    "file": "game.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F3AE.png",
+    "title": "OpenMoji game",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd",
+    "source": "https://openmoji.org/library/emoji-1F3AE/",
+    "license": "CC BY-SA 4.0；嵌入原图，未改造",
+    "bytes": 10337,
+    "sha256": "5fdcae50fcfac2f1d51860e15b4ee5986a33a4938e8b978618ab767c28a6d177"
+  },
+  {
+    "file": "movie.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F3AC.png",
+    "title": "OpenMoji movie",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd",
+    "source": "https://openmoji.org/library/emoji-1F3AC/",
+    "license": "CC BY-SA 4.0；嵌入原图，未改造",
+    "bytes": 6860,
+    "sha256": "f58aca41ef1eaacffe28906abc2dccff7cd38f28d82efe4d8349290cb6b88f1f"
+  },
+  {
+    "file": "computer.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F4BB.png",
+    "title": "OpenMoji computer",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd",
+    "source": "https://openmoji.org/library/emoji-1F4BB/",
+    "license": "CC BY-SA 4.0；嵌入原图，未改造",
+    "bytes": 3644,
+    "sha256": "7bd058690c85cff7ca1b62f114dcc955505839c4a4f3f830f3e05a8d8e79dd09"
+  },
+  {
+    "file": "robot.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F916.png",
+    "title": "Robot",
+    "author": "Mariella Steeb",
+    "source": "https://openmoji.org/library/emoji-1F916/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Mariella Steeb",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 9629,
+    "sha256": "64ac345b8acc15cdcfcccf62a24b9f2163bbab6c1602ecccac1d514d5f0dc449"
+  },
+  {
+    "file": "planet.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1FA90.png",
+    "title": "Ringed planet",
+    "author": "Liz Bravo",
+    "source": "https://openmoji.org/library/emoji-1FA90/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Liz Bravo",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 12903,
+    "sha256": "73d4510ca4e5ff096f483dea6889448912351064379e60ff088854234b8b8c3f"
+  },
+  {
+    "file": "laptop.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F4BB.png",
+    "title": "Laptop",
+    "author": "Jonas Roßner",
+    "source": "https://openmoji.org/library/emoji-1F4BB/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Jonas Roßner",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 3644,
+    "sha256": "7bd058690c85cff7ca1b62f114dcc955505839c4a4f3f830f3e05a8d8e79dd09"
+  },
+  {
+    "file": "child.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F9D2.png",
+    "title": "Child",
+    "author": "Johanna Wellnitz",
+    "source": "https://openmoji.org/library/emoji-1F9D2/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Johanna Wellnitz",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 10733,
+    "sha256": "35f91fdf708f94e1d7cb845d0ca931ad49ac3ae597e9980f7a8be0777628d33a"
+  },
+  {
+    "file": "technologist.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F9D1-200D-1F4BB.png",
+    "title": "Technologist",
+    "author": "Benedikt Groß",
+    "source": "https://openmoji.org/library/emoji-1F9D1-200D-1F4BB/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Benedikt Groß",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 12792,
+    "sha256": "fd74be8fead42ccce76752438b7144f85a6c2f2c622de7028029ac9563463fb9"
+  },
+  {
+    "file": "tools.png",
+    "url": "https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/618x618/1F6E0.png",
+    "title": "Hammer and wrench",
+    "author": "Hilda Kalyoncu",
+    "source": "https://openmoji.org/library/emoji-1F6E0/",
+    "license": "CC BY-SA 4.0",
+    "credit": "OpenMoji contributors / HfG Schwäbisch Gmünd; Hilda Kalyoncu",
+    "modifications": "Original PNG, scaled in HTML/CSS, no graphic alterations.",
+    "bytes": 14433,
+    "sha256": "2351297308e6cfa86e79b002da447d662586ab6699e35718abcac26cc9b0c48f"
+  },
+  {
+    "file": "scene-cosmic-cliffs-2000.png",
+    "title": "Cosmic Cliffs in the Carina Nebula (NIRCam Image)",
+    "credit": "NASA, ESA, CSA, STScI",
+    "source": "https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/",
+    "license": "NASA Media Usage Guidelines; education/information; no endorsement",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "modifications": "Resized source and cropped via CSS background. Infrared scientific imaging, not naked-eye true color.",
+    "bytes": 3425123,
+    "sha256": "39ad616e232f9f8a5c028d2ee0ecb8414eba6a3f8e3f0335eafbe21e531f8282"
+  }
+]

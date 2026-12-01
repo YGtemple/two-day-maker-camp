@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星球小队 · 我的第一个网页</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101D35;color:#F3F1E9;font-family:"Microsoft YaHei",sans-serif;min-height:100vh;padding:7vw;display:flex;align-items:center}main{max-width:1100px;width:100%;margin:auto}.label{color:#85C8B5;letter-spacing:3px;font:13px Consolas,monospace}h1{font-size:clamp(34px,5.5vw,70px);line-height:1.3;margin:25px 0}p{font-size:clamp(18px,2.2vw,27px);line-height:1.7}.layout{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:center}figure{margin:0}img{display:block;width:100%;max-width:400px;border-radius:50%;box-shadow:0 0 80px #85C8B522}figcaption{font-size:11px;color:#B0C1C9;line-height:1.8;margin-top:22px}button{background:#85C8B5;color:#101D35;border:0;border-radius:5px;cursor:pointer;font:600 20px "Microsoft YaHei",sans-serif;padding:16px 25px;margin:16px 0}button:focus-visible{outline:3px solid #F4C95D;outline-offset:6px}.hint{font-size:13px;color:#A7BCC4;border-top:1px solid #41586B;padding-top:20px;margin-top:35px}.small{font-size:14px;color:#A7BCC4}a{color:#85C8B5}@media(max-width:700px){.layout{grid-template-columns:1fr}img{width:190px}.layout figure{order:-1}figcaption{font-size:10px}body{padding:30px 22px}}
+</style>
+</head>
+<body>
+<main>
+<p class="label">TEAM PLANET / OUR FIRST WEBSITE</p>
+<div class="layout"><section>
+<!-- 积木1：修改大标题 -->
+<h1>欢迎来到<br>我们的太空站</h1>
+<!-- 积木2：修改这一句介绍 -->
+<p>四个人，一起探索。<br>这里有我们的想法，也有我们的故事。</p>
+<!-- 积木4：点击后只改变按钮背景颜色 -->
+<button type="button" onclick="this.style.background='#F4C95D'">点亮太空站</button>
+<p class="small">点一下按钮，看看它有什么变化。</p>
+</section><figure>
+<!-- 积木3：图片路径必须和文件实际位置一致 -->
+<img src="images/earth.jpg" alt="蓝色地球的太空影像">
+<figcaption>Blue Marble 2012 · NASA/NOAA/GSFC/Suomi NPP<br>用于教育展示，不代表NASA背书。图片来源记录见课程素材说明。</figcaption>
+</figure></div>
+<p class="hint">练习：用文本编辑器打开本文件，改一处文字 → 保存 → 在浏览器刷新。<br>请把整个网页文件夹一起保存，保留 images/earth.jpg 的相对位置。</p>
+<p class="small"><a href="../../index.html">返回造物营课堂</a> · 本地示例，无网络依赖</p>
+</main>
+</body>
+</html>
