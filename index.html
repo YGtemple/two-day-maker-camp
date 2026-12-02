@@ -3,13 +3,14 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light"><meta name="description" content="两天造物营离线互动课堂课件，8–15岁，四人协作，网页、游戏、AI短片与路演。">
-<title>两天造物营 · 创客实验室</title>
+<title>两天造物营 · 创作游乐场</title>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="film-models.css">
 </head>
 <body>
 <a href="#stage" class="skip-link">跳到当前教学屏</a>
 <header class="topbar">
- <a class="brand" href="#screen/1" aria-label="回到封面"><span class="brand-mark" aria-hidden="true">↗</span><span>两天造物营<small>MAKER MISSION / 02 DAYS</small></span></a>
+ <a class="brand" href="#screen/1" aria-label="回到封面"><span class="brand-mark" aria-hidden="true">造</span><span>两天造物营<small>CREATOR CLUB / 02 DAYS</small></span></a>
  <nav class="chapter-nav" aria-label="章节"></nav>
  <div class="top-actions"><button id="directory" title="章节目录（D）" aria-label="打开章节目录"><span aria-hidden="true">☷</span> 目录</button><button id="fullscreen" title="全屏或专注（F）" aria-label="全屏或专注视图">⛶</button></div>
 </header>
@@ -23,10 +24,19 @@
  <div id="current-time" class="current-time"></div>
  <div class="footer-right"><button id="timer-toggle" title="打开课堂计时器"><span aria-hidden="true">◷</span> <span id="timer-label">计时</span></button><button id="notes-toggle" aria-expanded="false" aria-controls="teacher-notes" title="教师备注（N）">教师备注</button><button id="more" aria-label="工具与使用帮助">···</button></div>
 </footer>
-<dialog id="directory-dialog" class="directory-dialog"><div class="dialog-head"><div><span class="eyebrow">MISSION CONTROL</span><h2>今天，我们走到哪里了？</h2></div><button data-close aria-label="关闭目录">×</button></div><div class="directory-tools"><input id="search" type="search" placeholder="搜索标题、步骤或知识点" aria-label="搜索课程页面"><button id="start-over">从头开始</button></div><div id="directory-list"></div></dialog>
+<dialog id="directory-dialog" class="directory-dialog"><div class="dialog-head"><div><span class="eyebrow">PICK A CHAPTER</span><h2>今天，我们走到哪里了？</h2></div><button data-close aria-label="关闭目录">×</button></div><div class="directory-tools"><input id="search" type="search" placeholder="搜索标题、步骤或知识点" aria-label="搜索课程页面"><button id="start-over">从头开始</button></div><div id="directory-list"></div></dialog>
 <dialog id="timer-dialog" class="small-dialog"><div class="dialog-head"><h2>留一点时间，专心做</h2><button data-close aria-label="关闭计时器">×</button></div><div class="timer-face" id="timer-face" role="timer" aria-live="off">10:00</div><div class="timer-settings"><label>分钟 <input id="timer-minutes" type="number" min="1" max="180" value="10"></label><div class="timer-presets"><button data-minutes="3">3分</button><button data-minutes="10">10分</button><button data-minutes="20">20分</button></div></div><div class="action-row"><button id="timer-start" class="primary">开始</button><button id="timer-reset">重置</button></div><p class="muted">关闭窗口后会继续计时；暂停与重置由老师控制。</p><p id="timer-announcement" role="status" aria-live="polite"></p></dialog>
 <dialog id="help-dialog" class="small-dialog"><div class="dialog-head"><h2>授课工具</h2><button data-close aria-label="关闭工具">×</button></div><div class="help-links"><a href="print.html" target="_blank" rel="noopener">打印任务卡与评价表 ↗</a><a href="examples/web/index.html" target="_blank" rel="noopener">打开完整本地网页示例 ↗</a><button id="source-toggle">素材来源与许可</button><button id="focus-toggle">切换专注授课视图</button></div><dl class="key-list"><div><dt>← → / 空格</dt><dd>上一屏 / 下一屏</dd></div><div><dt>D / N / F</dt><dd>目录 / 教师备注 / 全屏</dd></div><div><dt>Esc</dt><dd>关闭弹窗或退出全屏</dd></div></dl><p class="muted">输入文字、中文输入法组合中或游戏获得焦点时，快捷翻页会自动避让。仅在本机记住页码，不记录学生输入或个人资料。</p></dialog>
-<dialog id="source-dialog" class="source-dialog"><div class="dialog-head"><h2>素材来源与许可</h2><button data-close aria-label="关闭来源">×</button></div><div class="sources-body"><p>课件独立设计。参考公开教育课件的构图思路，未复制付费模板。课程依据原教案，并按8–15岁、离线授课与成人监督要求补充实现。</p><h3>星云主视觉</h3><img class="source-thumb" src="assets/scene-cosmic-cliffs-2000.png" alt="NASA韦布宇宙悬崖科学成像"><p>NASA, ESA, CSA, STScI · <a href="https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/" target="_blank" rel="noopener">Cosmic Cliffs / NIRCam</a>。红外观测的科学成像，不是肉眼所见原色。按<a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" target="_blank" rel="noopener">NASA教育与信息使用规范</a>使用，不暗示NASA背书。</p><h3>OpenMoji图标</h3><p><a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> · OpenMoji contributors / HfG Schwäbisch Gmünd，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>。使用原始PNG，仅缩放与排版；此许可针对图标，不套用到整套课程。</p><p>包括robot、rocket、planet、cat、laptop、child、technologist、tools，以及game、movie。地球图：NASA/NOAA/GSFC/Suomi NPP，Blue Marble 2012，按NASA媒体规范用于教育。</p><h3>教学示意</h3><p>浏览器、积木、坐标、游戏、时间轴和分镜排版为原创HTML/CSS/Canvas教学示意；游戏不是Scratch导出。提示词配图不是实际生成结果，离线分镜不是AI成片。Scratch技术参考官方Catch Game教学卡。</p><p><a href="https://cms.scratchfoundation.org/assets/92d2b0dd-bd61-4cf0-8377-ef87573d58bb" target="_blank" rel="noopener">Scratch官方Catch Game卡片</a> · <a href="SOURCE_ASSETS.md" target="_blank">完整本地来源说明</a></p><p class="muted">这些外部链接仅供核验来源；授课及图片显示不依赖网络。</p></div></dialog>
+<dialog id="source-dialog" class="source-dialog"><div class="dialog-head"><h2>素材来源与许可</h2><button data-close aria-label="关闭来源">×</button></div><div class="sources-body"><p>界面视觉参考<a href="https://ygtemple.github.io/yuanfang-ai-course-wang/" target="_blank" rel="noopener">圆方AI云校公开页面</a>的纸色、紫黄配色与硬边框语言。本课件布局、课程与离线交互独立实现，未引用其字体、脚本或素材。课程依据原教案，并按8–15岁、离线授课与成人监督要求补充实现。</p><h3>可替换的科学图片示例</h3><p>以下素材保留作教学示范；孩子的网页、游戏与短片题材自主选择。</p><img class="source-thumb" data-src="assets/scene-cosmic-cliffs-2000.png" alt="NASA韦布宇宙悬崖科学成像"><p>NASA, ESA, CSA, STScI · <a href="https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/" target="_blank" rel="noopener">Cosmic Cliffs / NIRCam</a>。红外观测的科学成像，不是肉眼所见原色。按<a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" target="_blank" rel="noopener">NASA教育与信息使用规范</a>使用，不暗示NASA背书。</p><h3>OpenMoji图标</h3><p><a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji</a> · OpenMoji contributors / HfG Schwäbisch Gmünd，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>。保留原始PNG；图标在教学模型中作缩放、裁切与水平翻转，衍生展示遵循同一CC BY-SA 4.0许可；此许可不套用到整套原创课程。</p><p>包括robot、rocket、planet、cat、laptop、child、technologist、tools，以及game、movie。地球图：NASA/NOAA/GSFC/Suomi NPP，Blue Marble 2012，按NASA媒体规范用于教育。</p><h3>教学示意</h3><p>浏览器、积木、坐标、游戏、时间轴和分镜排版为原创HTML/CSS/Canvas教学示意；游戏不是Scratch导出。提示词配图不是实际生成结果，离线分镜不是AI成片。Scratch技术参考官方Catch Game教学卡。</p><p><a href="https://cms.scratchfoundation.org/assets/92d2b0dd-bd61-4cf0-8377-ef87573d58bb" target="_blank" rel="noopener">Scratch官方Catch Game卡片</a> · <a href="SOURCE_ASSETS.md" target="_blank">完整本地来源说明</a></p><p class="muted">这些外部链接仅供核验来源；授课及图片显示不依赖网络。</p></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="course-data.js"></script><script src="local-image.js"></script><script src="app.js"></script>
+<script src="course-data.js"></script><script src="local-image.js"></script><script src="film-models.js"></script><script src="app.js"></script>
+<script>
+document.getElementById('source-toggle').addEventListener('click', function () {
+ const image = document.querySelector('#source-dialog .source-thumb[data-src]');
+ if (image) {
+  image.src = image.dataset.src;
+  image.removeAttribute('data-src');
+ }
+}, {once:true});
+</script>
 </body></html>

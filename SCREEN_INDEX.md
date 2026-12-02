@@ -1,6 +1,6 @@
 # 115屏课程索引
 
-页码为1基，QA goTo参数为0基。标题与实际课程数据同步。
+页码为1基，QA goTo参数为0基。标题、类型与时间由课程数据自动同步。
 
 |屏|章节|标题|类型|时间|
 |---:|---|---|---|---|
@@ -21,9 +21,9 @@
 |15|第一天上午 · 网页|[网页和海报，有什么不同？](index.html#screen/15)|quiz||
 |16|第一天上午 · 网页|[上午航线 · 先拼起来](index.html#screen/16)|timeline||
 |17|第一天上午 · 网页|[上午航线 · 再改、再秀](index.html#screen/17)|timeline||
-|18|第一天上午 · 网页|[六张主题卡，只选一个](index.html#screen/18)|themes||
+|18|第一天上午 · 网页|[网页主题，从你们感兴趣的事开始](index.html#screen/18)|themes||
 |19|第一天上午 · 网页|[选一套配色，让网页像一个团队](index.html#screen/19)|palette||
-|20|第一天上午 · 网页|[图片在哪里，网页就去哪里找](index.html#screen/20)|path||
+|20|第一天上午 · 网页|[图片路径：位置与文件名要一致](index.html#screen/20)|path||
 |21|第一天上午 · 网页|[HTML，就像四块积木](index.html#screen/21)|flow||
 |22|第一天上午 · 网页|[第一步，存成 index.html](index.html#screen/22)|code||
 |23|第一天上午 · 网页|[大标题和介绍，各有一块位置](index.html#screen/23)|code||
@@ -42,63 +42,63 @@
 |36|第一天上午 · 网页|[收好第一件作品，准备换岗](index.html#screen/36)|task|11:50–12:00|
 |37|第一天上午 · 网页|[小测：哪一步最有用？](index.html#screen/37)|quiz||
 |38|第一天上午 · 网页|[下一站：让规则动起来](index.html#screen/38)|statement|午间交接|
-|39|第一天下午 · 游戏|[第二件作品：接水果小游戏](index.html#screen/39)|mission|第一天 14:00–17:00|
+|39|第一天下午 · 游戏|[第二件作品：我们的可玩作品](index.html#screen/39)|mission|第一天 14:00–17:00|
 |40|第一天下午 · 游戏|[下午航线 · 先能玩](index.html#screen/40)|timeline||
 |41|第一天下午 · 游戏|[下午航线 · 测试让它更好](index.html#screen/41)|timeline||
-|42|第一天下午 · 游戏|[三种游戏，先选一条路线](index.html#screen/42)|choices||
-|43|第一天下午 · 游戏|[先玩三分钟，找出它的规则](index.html#screen/43)|game||
-|44|第一天下午 · 游戏|[拆游戏：角色＋规则＋输赢](index.html#screen/44)|flow|14:10–14:25|
-|45|第一天下午 · 游戏|[规则先商量，代码才不会打架](index.html#screen/45)|task||
+|42|第一天下午 · 游戏|[从兴趣出发，设计一个可玩的想法](index.html#screen/42)|choices||
+|43|第一天下午 · 游戏|[可玩演示：观察动作与反馈](index.html#screen/43)|game||
+|44|第一天下午 · 游戏|[拆游戏：目标、动作、规则与反馈](index.html#screen/44)|flow|14:10–14:25|
+|45|第一天下午 · 游戏|[先把可测试的规则说清楚](index.html#screen/45)|task||
 |46|第一天下午 · 游戏|[认识Scratch的四块工作区](index.html#screen/46)|scratch||
-|47|第一天下午 · 游戏|[先准备两个角色：篮子、苹果](index.html#screen/47)|task||
+|47|第一天下午 · 游戏|[可替换演示：认识角色与场景](index.html#screen/47)|task||
 |48|第一天下午 · 游戏|[舞台有坐标：x管左右，y管上下](index.html#screen/48)|coord||
-|49|第一天下午 · 游戏|[篮子脚本：左右键，管左右移动](index.html#screen/49)|blocks||
-|50|第一天下午 · 游戏|[苹果起点：从上方随机出现](index.html#screen/50)|blocks||
-|51|第一天下午 · 游戏|[漏接后，苹果回到上方](index.html#screen/51)|blocks||
-|52|第一天下午 · 游戏|[创建变量“得分”，开局先归零](index.html#screen/52)|blocks||
-|53|第一天下午 · 游戏|[接到了：得分＋1，立刻回顶部](index.html#screen/53)|blocks||
-|54|第一天下午 · 游戏|[再加一个变量：生命从3开始](index.html#screen/54)|blocks||
-|55|第一天下午 · 游戏|[胜利条件：得分达到10](index.html#screen/55)|blocks||
-|56|第一天下午 · 游戏|[结束条件：生命变成0](index.html#screen/56)|blocks||
-|57|第一天下午 · 游戏|[最小可玩版本，先通过这四关](index.html#screen/57)|task|14:25–15:15|
-|58|第一天下午 · 游戏|[Bug挑战：为什么接一个加了20分？](index.html#screen/58)|bug||
+|49|第一天下午 · 游戏|[演示脚本：左右键控制角色移动（可替换）](index.html#screen/49)|blocks||
+|50|第一天下午 · 游戏|[演示脚本：移动对象的起点（可替换）](index.html#screen/50)|blocks||
+|51|第一天下午 · 游戏|[演示脚本：边界触发后的状态重置](index.html#screen/51)|blocks||
+|52|第一天下午 · 游戏|[演示脚本：创建一个计数变量](index.html#screen/52)|blocks||
+|53|第一天下午 · 游戏|[演示脚本：触发一次反馈（可替换）](index.html#screen/53)|blocks||
+|54|第一天下午 · 游戏|[演示脚本：记录一个状态变量](index.html#screen/54)|blocks||
+|55|第一天下午 · 游戏|[演示脚本：达到条件后结束](index.html#screen/55)|blocks||
+|56|第一天下午 · 游戏|[演示脚本：另一种停止条件](index.html#screen/56)|blocks||
+|57|第一天下午 · 游戏|[最小可玩版本：先验证你们的核心规则](index.html#screen/57)|task|14:25–15:15|
+|58|第一天下午 · 游戏|[技术演示的可替换Bug：追踪一次重复触发](index.html#screen/58)|bug||
 |59|第一天下午 · 游戏|[保存游戏，休息十分钟](index.html#screen/59)|break|15:15–15:25|
-|60|第一天下午 · 游戏|[只加一个功能，先商量再加](index.html#screen/60)|task|15:25–16:10|
-|61|第一天下午 · 游戏|[隔壁组当测试员：只玩两分钟](index.html#screen/61)|task|16:10–16:35|
+|60|第一天下午 · 游戏|[选一个你们想尝试的改进](index.html#screen/60)|task|15:25–16:10|
+|61|第一天下午 · 游戏|[请同伴试玩你们的作品](index.html#screen/61)|task|16:10–16:35|
 |62|第一天下午 · 游戏|[修好后，再测同一个问题](index.html#screen/62)|check||
-|63|第一天下午 · 游戏|[秀一秀：四人讲懂自己的游戏](index.html#screen/63)|share|16:35–16:50|
+|63|第一天下午 · 游戏|[秀一秀：四人介绍自选游戏](index.html#screen/63)|share|16:35–16:50|
 |64|第一天下午 · 游戏|[收尾：给明天留好线索](index.html#screen/64)|task|16:50–17:00|
-|65|第二天上午 · AI短片|[第三件作品：15秒AI短片](index.html#screen/65)|mission|第二天 9:00–12:00|
+|65|第二天上午 · AI短片|[第三件作品：自选主题的短片或分镜](index.html#screen/65)|mission|第二天 9:00–12:00|
 |66|第二天上午 · AI短片|[看一个15秒的分镜播放示例](index.html#screen/66)|film||
-|67|第二天上午 · AI短片|[上午航线 · 故事先说清楚](index.html#screen/67)|timeline||
-|68|第二天上午 · AI短片|[上午航线 · 剪成能播的短片](index.html#screen/68)|timeline||
-|69|第二天上午 · AI短片|[做短片，只有四大步](index.html#screen/69)|flow|9:10–9:25|
-|70|第二天上午 · AI短片|[AI工具有规则，我们先守住边界](index.html#screen/70)|safety||
-|71|第二天上午 · AI短片|[一句话故事：谁＋想要什么＋结果](index.html#screen/71)|story|9:25–9:50|
-|72|第二天上午 · AI短片|[四个故事，只选一个拍](index.html#screen/72)|task||
-|73|第二天上午 · AI短片|[15秒，先切成五格](index.html#screen/73)|storyboard||
-|74|第二天上午 · AI短片|[五个画面，四个人都认领](index.html#screen/74)|roles||
-|75|第二天上午 · AI短片|[说法一：画一只猫](index.html#screen/75)|prompt||
-|76|第二天上午 · AI短片|[说法二：加上角色与地点](index.html#screen/76)|prompt||
-|77|第二天上午 · AI短片|[说法三：再补画面感](index.html#screen/77)|prompt||
-|78|第二天上午 · AI短片|[三种说法，比较“说清楚了什么”](index.html#screen/78)|prompts||
-|79|第二天上午 · AI短片|[提示词配方：先主角，再动作和环境](index.html#screen/79)|flow||
-|80|第二天上午 · AI短片|[生成前，先过一遍检查表](index.html#screen/80)|task|9:50–10:35|
-|81|第二天上午 · AI短片|[选图时，看故事，也看错误](index.html#screen/81)|check||
-|82|第二天上午 · AI短片|[画错了，先改一个关键点](index.html#screen/82)|bug||
-|83|第二天上午 · AI短片|[生成排队时，我们也能往前走](index.html#screen/83)|task||
-|84|第二天上午 · AI短片|[把故事保存好，休息十分钟](index.html#screen/84)|break|10:35–10:45|
-|85|第二天上午 · AI短片|[图生视频：生成5秒，再选其中3秒](index.html#screen/85)|editing|10:45–11:25|
-|86|第二天上午 · AI短片|[时间线上，五格排成一条路](index.html#screen/86)|editing||
-|87|第二天上午 · AI短片|[字幕：短一点，才能来得及读](index.html#screen/87)|task||
-|88|第二天上午 · AI短片|[声音：听得清，也用得合规](index.html#screen/88)|task||
-|89|第二天上午 · AI短片|[导出前，按顺序检查四件事](index.html#screen/89)|check||
-|90|第二天上午 · AI短片|[秀一秀：每人说一个画面](index.html#screen/90)|share|11:45–12:00|
+|67|第二天上午 · AI短片|[上午航线 · 从观察到展示](index.html#screen/67)|timeline|9:00–10:45|
+|68|第二天上午 · AI短片|[景别：远、中、近，改变观众看见什么](index.html#screen/68)|cameraLab|9:10–9:25|
+|69|第二天上午 · AI短片|[景别与角度，是两种选择](index.html#screen/69)|cameraLab|9:10–9:25|
+|70|第二天上午 · AI短片|[构图：给主体和字幕留位置](index.html#screen/70)|visualLab|9:10–9:25|
+|71|第二天上午 · AI短片|[明暗与冷暖：先看清，再表达](index.html#screen/71)|visualLab|9:10–9:25|
+|72|第二天上午 · AI短片|[镜头接得上：方向与色调连续](index.html#screen/72)|visualLab|9:10–9:25|
+|73|第二天上午 · AI短片|[从兴趣到15秒：一件小事就够了](index.html#screen/73)|task|9:25–9:50|
+|74|第二天上午 · AI短片|[故事与非故事：选适合你们内容的结构](index.html#screen/74)|storyLab|9:25–9:50|
+|75|第二天上午 · AI短片|[写下并协商你们想表达的内容](index.html#screen/75)|task|9:25–9:50|
+|76|第二天上午 · AI短片|[把自选内容切成五格](index.html#screen/76)|storyboard|9:50–10:10|
+|77|第二天上午 · AI短片|[四个人，各自认领一格并写提示词](index.html#screen/77)|roles|9:50–10:20|
+|78|第二天上午 · AI短片|[提示词配方：主体＋动作＋环境＋画面选择](index.html#screen/78)|flow|9:50–10:25|
+|79|第二天上午 · AI短片|[画面描述是否服务你们的表达？](index.html#screen/79)|task|10:10–10:20|
+|80|第二天上午 · AI短片|[成人提交前：检查年龄、授权、隐私与内容](index.html#screen/80)|safety|10:20–10:35|
+|81|第二天上午 · AI短片|[描述比较：哪些信息更容易看懂？](index.html#screen/81)|prompts|10:20–10:35|
+|82|第二天上午 · AI短片|[成人监督提交；排队时继续创作](index.html#screen/82)|task|9:50–10:35|
+|83|第二天上午 · AI短片|[提交排队时，准备好离线备选](index.html#screen/83)|task|10:25–10:35|
+|84|第二天上午 · AI短片|[保存故事与素材，休息十分钟](index.html#screen/84)|break|10:35–10:45|
+|85|第二天上午 · AI短片|[让镜头动起来：剪辑与过渡](index.html#screen/85)|editing|10:45–11:25|
+|86|第二天上午 · AI短片|[字幕与声音：清晰、合规、不过度](index.html#screen/86)|editing|10:45–11:25|
+|87|第二天上午 · AI短片|[导出前检查：时长、顺序、可读与授权](index.html#screen/87)|check|11:25–11:40|
+|88|第二天上午 · AI短片|[保存、复看、修订，给每个选择留证据](index.html#screen/88)|task|11:25–11:45|
+|89|第二天上午 · AI短片|[排练展示：每人说一个选择](index.html#screen/89)|task|11:45–12:00|
+|90|第二天上午 · AI短片|[秀一秀：分享你们选择的内容与过程](index.html#screen/90)|share|11:45–12:00|
 |91|第二天下午 · 路演|[最后一站：把作品讲给别人听](index.html#screen/91)|mission|第二天 14:00–17:00|
 |92|第二天下午 · 路演|[下午航线 · 让每组被看见](index.html#screen/92)|timeline||
 |93|第二天下午 · 路演|[3分钟，四人四段刚刚好](index.html#screen/93)|road||
 |94|第二天下午 · 路演|[准备提词卡，每人写一句](index.html#screen/94)|task|14:00–14:30|
-|95|第二天下午 · 路演|[演示顺序：网页 → 游戏 → 短片](index.html#screen/95)|flow||
+|95|第二天下午 · 路演|[演示顺序：先分享最能说明过程的作品](index.html#screen/95)|flow||
 |96|第二天下午 · 路演|[最值得讲的，是我们怎么过关](index.html#screen/96)|story||
 |97|第二天下午 · 路演|[排练30分钟，每轮只改一件事](index.html#screen/97)|task|14:00–14:30|
 |98|第二天下午 · 路演|[上台前的最后检查](index.html#screen/98)|check||
