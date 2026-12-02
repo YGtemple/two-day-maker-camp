@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HTML QA 工具自测：非最终课件</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; font-family: Arial, sans-serif; }
+    main { max-width: 760px; margin: 32px auto; padding: 24px; }
+    img { width: 32px; height: 32px; }
+    button { margin-right: 12px; padding: 10px 16px; }
+    #notes { margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>浏览器 QA 工具自测</h1>
+    <p>此页只验证工具连通性、交互、截图与受控错误捕获。</p>
+    <p id="page-state">第 1 页</p>
+    <img id="loaded-image" alt="本地内嵌图片" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aN3cAAAAASUVORK5CYII=">
+    <p><button id="next" type="button">下一页</button><button id="toggle-notes" type="button" aria-expanded="false">讲师备注</button></p>
+    <aside id="notes" hidden>工具自测备注：不是课程内容。</aside>
+  </main>
+  <script>
+    let page = 1;
+    document.querySelector('#next').addEventListener('click', () => {
+      page += 1;
+      document.querySelector('#page-state').textContent = `第 ${page} 页`;
+    });
+    document.querySelector('#toggle-notes').addEventListener('click', event => {
+      const notes = document.querySelector('#notes');
+      notes.hidden = !notes.hidden;
+      event.currentTarget.setAttribute('aria-expanded', String(!notes.hidden));
+    });
+    console.log('HTML_QA_SMOKE_READY');
+  </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Generated verification and runtime artifacts are intentionally outside the archive.
+**/*.docx
+**/*.pdf
+**/*.png
+**/selftest-results/
+**/cli-results/
+**/course-sweep-results/
+**/screenshots/
+**/qa-port-fix-*/
+**/.profiles/
+**/pages-*/
+**/real-session*/
